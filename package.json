@@ -1,0 +1,21 @@
+{
+	"name": "ai-coding-test",
+	"version": "1.0.0",
+	"description": "test for ai coding",
+	"license": "ISC",
+	"author": "",
+	"type": "module",
+	"main": "secretMessage.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"dependencies": {
+		"@types/node": "^24.3.0",
+		"@types/node-fetch": "^2.6.13",
+		"jsdom": "^26.1.0",
+		"puppeteer": "^24.17.0"
+	},
+	"devDependencies": {
+		"@types/jsdom": "^21.1.7"
+	}
+}
